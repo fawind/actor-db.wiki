@@ -1,6 +1,8 @@
 ## Akka
 **[Transactors](https://doc.akka.io/docs/akka/2.0/java/transactors.html)**
 
+**[Akka Cluster Intro (Lightbend)](https://developer.lightbend.com/blog/2017-05-17-atotm-clustering-and-remoting/)**
+
 ## Paper
 
 **[Actor Database Systems: A Manifesto [Shah 2017]](https://arxiv.org/pdf/1707.06507.pdf)**
